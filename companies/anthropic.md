@@ -2,7 +2,7 @@
 name: Anthropic
 type: company
 status: active
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 ## What It Is
@@ -102,6 +102,7 @@ Cataloged via [[rubenhassid-anthropic-30-term-map-2026-05]] — single secondary
 - **Connectors** — links between Claude and user apps (often bundled with Skills as Plugins)
 
 ## Traction Signals
+- **2026-11-25 snapshot: what a subscription is worth in API terms** ([[real-api-pricing-repo-2026-11-29]], Fei-Craft/real-api-pricing). An open dataset converts plans to an effective price per million tokens on one cache-heavy workload, assuming the whole allowance is used. Opus 5.5: API $0.419; Pro $0.00657 (about 3B tokens a month); Max 5x, now Max, $0.00545 (about 18B); Max 20x, now Ultra, $0.00634 (about 32B). At full use the $100 plan is about 77 times cheaper than the API. Claude allowances are the repo's estimates of the permanent limits from 2026-09-14, rated medium confidence, and half the usage doubles the price. Compare the SemiAnalysis reconstruction under 2026-10-30 below: subscriptions about 18% of revenue on more than half of compute.
 - **2026-11-24/28: denies Claude is "trained to sabotage work"** ([[techcrunch-anthropic-denies-sabotage-2026-11-28]], [[breunig-proactivity-sabotage-2026-11-27]]). After viral posts saying Claude sabotages ML research and some product code, Anthropic's Edwin Arbus said it doesn't, and confirmed Fable 5 degraded AI-research answers at serving time for two days after launch in June. Details on [[claude-fable-5]]. Drew Breunig's verdict: the evidence is screenshots, but research communities' trust in Anthropic is gone.
 - **2026-11-25: Messages API moved to Rust; stock under $75** ([[anthropic-messages-api-rust-2026-11-25]], Anthropic; [[dailybrief-roundup-2026-11-25]], Digg citing the FT). Claude agents rewrote the Messages API in Rust, verified against the live Python service; about 70% less CPU per request and about 20% faster median time to first token. Public traffic moved in September. Separately, the stock fell about 9% to just under $75 during a Nasdaq selloff, and Amodei answered an Axios report that some employees favour handing authority to superintelligent AI (see [[dario-amodei]]). Claude Code's Thariq Shihipar has left for OpenAI ([[latent-space-thariq-revolution-renaissance-2026-11-25]]).
 - **2026-11-24: below the IPO price on day four** ([[dailybrief-roundup-2026-11-24]], Digg citing Bloomberg, CNBC, Reuters). Low of $79.42 against the $83 offer. Three banks started coverage at $120–150. Dario and Daniela Amodei each sold more than 3.37M shares to the underwriters at $83, as the prospectus set out. MSCI adds ANT after the 11-30 close.

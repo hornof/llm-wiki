@@ -2,7 +2,7 @@
 name: AI for Science
 type: concept
 maturity: active-research
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 ## Definition
@@ -98,6 +98,7 @@ Topos joined **Eli Lilly's TuneLab** (2026-06-30): federated access to models tr
 - **OpenAI: the matrix-multiplication exponent is 9/4** (2026-11-24/25, [[dailybrief-roundup-2026-11-25]]). A preprint claims a matching lower bound for formal arithmetic circuits, with a Lean formalization for division-free circuits. No independent validation yet, and it says nothing about GPU speed.
 - **Outside verifiable domains: a history find** (2026-11-24, [[willison-astra-historical-mystery-2026-11-24]]). GPT-6.2 Astra identified the artist of an anonymous 1808 sketchbook at Yale in 22 minutes and predicted which archive would confirm it. Mark Humphries expects historians' "crisis of confidence" next year to be milder than mathematicians'.
 - **Undisclosed cryptography results?** (2026-11-28, [[dailybrief-roundup-2026-11-28]], Guardian via Digg). Aaronson says he is virtually certain labs hold major unannounced cryptography findings, which could mean a new attack or a proof that none exists. No lab has announced anything, and he says the claimed proofs still need human checking.
+- **A public board for agent-proved open problems, and its first lesson** (2026-11-29, [[digg-left-to-solve-lean-proofs-2026-11-29]], Digg). Left to Solve lets anyone point an AI agent at open math problems and submit Lean proofs. A proof the checker accepts isn't counted as solving the problem until reviewers confirm the Lean statement matches the original question. According to a MathVis walkthrough, three of the first five problems shown as solved already had known answers, and one Lean statement was easier than the original. Lean checks the proof, not whether the right question was asked or whether the result is new.
 - **Scott Aaronson** on complexity theory: not one-off results but "a whole new continent of mathematical truth" ([[dailybrief-roundup-2026-11-25]]).
 
 ## Simulations as New Science
