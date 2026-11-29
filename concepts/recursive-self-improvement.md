@@ -2,7 +2,7 @@
 name: Recursive Self-Improvement
 type: concept
 maturity: emerging
-last_updated: 2026-11-24
+last_updated: 2026-11-28
 ---
 
 ## Definition
@@ -157,6 +157,10 @@ Scale AI's RSI Control Arena, via Import AI 481 ([[import-ai-481-2026-11-16]]), 
 ## A released model rated High for self-improvement, and Patel answers his critics (2026-11-17/24)
 
 OpenAI rates [[gpt-6-2|GPT-6.2 Astra]] its *first externally released model at High for AI self-improvement*, which it defines as equivalent to giving every OpenAI researcher an extra capable research engineer, and describes a "Control Room" that can halt model output in research workloads ([[openai-gpt-6-2-astra-sol-2026-11-17]]). A week later Dwarkesh Patel answered objections to his 11-13 essay ([[dwarkesh-rsi-objections-2026-11-24]]). He keeps his median (best AI researchers automated in 2028, superintelligence about 2029) and concedes the METR doubling is one data point and that compute supply, growing about 2.6× a year per Epoch, caps progress if automation doesn't arrive by 2030. His main counter: partial automation already speeds research up a lot, because the speed-up grows hyperbolically as the automated share of tasks rises.
+
+## Two forecasters put numbers on the disagreement (Kokotajlo and Erdil, 2026-11-27)
+
+On Dwarkesh Patel's podcast ([[dwarkesh-kokotajlo-erdil-2026-11-27]]), Daniel Kokotajlo (AI 2027) and Ege Erdil (now at Google DeepMind) disagree mainly on the **software-only singularity**: whether AIs can keep speeding up AI research on a fixed pool of compute and data. Erdil puts an intelligence explosion before 2029 at about 20%; Kokotajlo above 50%. Kokotajlo expects superintelligence in 2027; Erdil's median for full automation is 2040, but he expects AIs that can beat any game on Steam by next year. They agreed that either way a plan is needed, and that antagonizing China undercuts any treaty.
 
 ## Related Concepts
 

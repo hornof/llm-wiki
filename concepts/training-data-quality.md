@@ -2,7 +2,7 @@
 name: Training Data Quality
 type: concept
 maturity: active-research
-last_updated: 2026-09-21
+last_updated: 2026-11-28
 ---
 
 ## Definition
@@ -59,6 +59,10 @@ TechCrunch, *"OpenAI's feud with mathematicians is only escalating"* ([[dailybri
 The bind is specific and worth stating plainly: the same week, OpenAI needs mathematicians to **verify** its [[dailybrief-roundup-2026-09-10|Navier–Stokes claim]], while mathematicians on mathstodon are already wary of sharing unpublished work with it. **A lab cannot simultaneously be in an IP dispute with a professional community and depend on that community as its verification layer.** That tension, not the letter itself, is the tracking signal. → [[openai]]. **Terence Tao's** AI-problem-flattening warning ([[dailybrief-roundup-2026-09-10]]) is the adjacent grievance from the same field — still a create-candidate, now at a second distinct complaint from mathematics.
 
 *(Secondary reporting; letter text and signatory list not fetched.)*
+
+## The coding-data market (2026-11-27)
+
+AINews reports several roughly one-year-old startups each earning about $100M a year from coding-data contracts with frontier labs ([[ainews-coding-data-market-2026-11-27]]). G2i's Gabe Greenberg describes what they sell: tasks designed by senior engineers to sit just beyond what a model can do now, each with a verifier that scores the result. Labs pay a premium for exclusive data and a discount for data competitors can also buy. This is the data side of [[verifiability-and-jagged-intelligence|the verifier argument]]: what labs buy is checkable tasks, not raw text.
 
 ## Strategic Implication
 
