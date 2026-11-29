@@ -3,7 +3,7 @@ name: Gemini
 type: model
 provider: Google DeepMind
 status: available
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 > **Status note:** `available` refers to Gemini 4 Argon, which has been generally available since 2026-10-13. **Gemini 4 Carbon** (2026-10-28) is restricted: cyber defenders first, then trusted partners in the Fairwind Program, with no public date yet. The status field doesn't fit that, the same gap as [[claude-mythos]].
@@ -61,6 +61,7 @@ Google's frontier model line, built by [[google-deepmind]]. This page covers the
 - Pick these for long-context work (1M tokens) and security tasks. For other work there's no independent evidence yet; compare on your own tasks.
 
 ## Community Sentiment
+- **Kavukcuoglu credits self-improvement** (2026-11-28, [[digg-kavukcuoglu-gemini-self-improvement-2026-11-28]], Digg on the FT). DeepMind's chief says recursive self-improvement drives Gemini's gains and release pace, and that Neon set daily usage records in Antigravity and the Gemini app. He gave no usage or market-share numbers. See [[recursive-self-improvement]].
 - **Neon's showcase: a Mont Blanc ski simulator** (2026-11-19/20, [[dailybrief-roundup-2026-11-20]], Digg citing Google). Google says Neon coded it in Antigravity, about 10,000 lines of JavaScript and shaders with no pre-made 3D models or sounds. Neither post gives development time or how much a person did.
 - **2026-11-02: GDPx** ([[semianalysis-gdpx-benchmark-2026-11-02]], Digg on SemiAnalysis). A new agent benchmark whose best model scores 12%. SemiAnalysis says safety classifiers pull down Opus 5.5 and GPT-6 Astra in cyber, biology and alignment tasks. Sundar Pichai praised its headroom and pointed to Carbon's cost line without a figure. Which model leads wasn't in Digg's text.
 

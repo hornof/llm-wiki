@@ -2,7 +2,7 @@
 name: Recursive Self-Improvement
 type: concept
 maturity: emerging
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 ## Definition
@@ -161,6 +161,10 @@ OpenAI rates [[gpt-6-2|GPT-6.2 Astra]] its *first externally released model at H
 ## Two forecasters put numbers on the disagreement (Kokotajlo and Erdil, 2026-11-27)
 
 On Dwarkesh Patel's podcast ([[dwarkesh-kokotajlo-erdil-2026-11-27]]), Daniel Kokotajlo (AI 2027) and Ege Erdil (now at Google DeepMind) disagree mainly on the **software-only singularity**: whether AIs can keep speeding up AI research on a fixed pool of compute and data. Erdil puts an intelligence explosion before 2029 at about 20%; Kokotajlo above 50%. Kokotajlo expects superintelligence in 2027; Erdil's median for full automation is 2040, but he expects AIs that can beat any game on Steam by next year. They agreed that either way a plan is needed, and that antagonizing China undercuts any treaty.
+
+## A lab chief credits self-improvement for the release pace (Kavukcuoglu, 2026-11-28)
+
+Koray Kavukcuoglu of Google DeepMind told the Financial Times that recursive self-improvement is behind Gemini's recent gains and its four releases in a few months (Argon, Carbon, Hydrogen, Neon), and that Google will never fully give up human oversight ([[digg-kavukcuoglu-gemini-self-improvement-2026-11-28]], Digg's summary; the FT piece wasn't read). The interview gives no measurement of how much it contributed or how autonomous the loop is, so it is a claim about direction, not evidence of the loop this page defines.
 
 ## Related Concepts
 
