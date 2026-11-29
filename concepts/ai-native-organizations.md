@@ -2,7 +2,7 @@
 name: AI-Native Organizations
 type: concept
 maturity: emerging
-last_updated: 2026-10-14
+last_updated: 2026-11-28
 ---
 
 > [!key-insight] Paul Graham foundational framing (2026-05-30)
@@ -115,6 +115,10 @@ Mechanisms worth carrying:
 - **"Build the factory before the product"** — reusable primitives first, so later launches accelerate. [[domain-specific-harness|Harness-as-the-asset]] as a sequencing rule.
 
 *(Podcast summary; no transcript obtained, audio not fetched. Self-reported and unaudited — 34 agents is a headcount, not a result, and no output or quality measure is attached.)*
+
+## Building for other companies' agents — Clay (2026-11-26)
+
+Clay, the go-to-market data company, reports usage split about 50/50 between its own agent and outside harnesses such as Claude Code using Clay's CLI ([[latent-space-clay-gtm-agents-2026-11-26]]). So it designs for agents it doesn't control. Other lessons from Jeff Barg, its Head of AI: a tool-loop agent failed and was rebuilt as a coding agent; customers dislike choosing models, so Clay is adding a router; don't post-train until inference spend reaches roughly $10M–$100M; and models still can't read a long agent trace and say where it went wrong.
 
 ## Copilot vs. Rebuild (Dorsey Signal, April 2026)
 

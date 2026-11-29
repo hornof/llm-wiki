@@ -2,7 +2,7 @@
 name: OpenAI
 type: company
 status: active
-last_updated: 2026-11-25
+last_updated: 2026-11-28
 ---
 
 ## What It Is
@@ -23,6 +23,7 @@ AI research lab and product company. Creator of GPT model family, ChatGPT, DALL-
 - [[alex-lupsasca]] — theoretical physicist on OpenAI's Science team; 2024 Breakthrough Prize in Fundamental Physics; coined the term [[vibe-physics]] for using GPT-5.x to derive novel theoretical physics results (May 2026)
 
 ## Traction Signals
+- **2026-11-26/27: countersues Apple** ([[dailybrief-roundup-2026-11-27]], Digg citing Reuters, 9to5Mac and the FT). OpenAI alleges trade-secret theft and threats against suppliers working on its devices. Apple sued first in July; that case goes to trial on 2027-07-19. Complaint not read.
 - **2026-11-24/25: hires Claude Code's Thariq Shihipar; claims ω = 9/4; a VP ≠ VNP proof** ([[latent-space-thariq-revolution-renaissance-2026-11-25]], [[dailybrief-roundup-2026-11-25]], [[ainews-gemini-4-neon-frontier-return-2026-11-24]]). Shihipar, a prominent voice on Anthropic's Claude Code team, announced a move to OpenAI. OpenAI's math repo claims the matrix-multiplication exponent is exactly 9/4, and OpenAI posted a VP ≠ VNP proof dated November 6, after Anthropic's appeared. See [[ai-for-science]].
 - **2026-11-22: Pachocki proposes shared limits on pretraining progress** ([[pachocki-perplexity-and-intelligence-2026-11-22]], OpenAI). The chief scientist publishes OpenAI's internal log-perplexity (GPT-3.5 about 0.99, GPT-4 about 0.91, current models below 0.8) and proposes limits labs would commit not to cross until monitoring reaches a milestone such as a successor to chain-of-thought monitors. No labs, enforcement or timetable are named.
 - **2026-11-20 (reported): Oracle says its OpenAI contract is fully funded** ([[dailybrief-roundup-2026-11-20]], Digg citing Reuters). After a $20B raise, about half stock and half debt, Oracle says its *"ability to deliver on our OpenAI contract does not depend on those discussions"* with further vendors. Nvidia rack handovers and the Abilene and Shackelford campuses are still ahead.

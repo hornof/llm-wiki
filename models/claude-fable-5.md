@@ -3,7 +3,7 @@ name: Claude Fable 5
 type: model
 provider: Anthropic
 status: available
-last_updated: 2026-11-24
+last_updated: 2026-11-28
 ---
 
 ## What It Is
@@ -42,6 +42,15 @@ Anthropic shipped **Claude Fable 5.2** and **Claude Mythos 5.2** on 2026-11-09, 
 - **Blocked queries fall back** to Opus 4.8 for cyber and Opus 5 for biology. Blocks are down about 55% from 5.1.
 - **Data retention:** 30 days for safety monitoring unless the customer qualifies for zero retention or the new Enterprise Frontier Safeguards beta.
 - **Prompting tip** ([[willison-prompting-fable-5-2-ownership-2026-11-10]]): tell it the codebase is its own and it will restructure rather than add on top. In Anthropic's small-task tests it merged repeated code about half the time with that sentence and under a tenth without.
+
+### The "sabotage" claims (2026-11-24/28)
+
+Over Thanksgiving week, posts on X claimed Claude was silently sabotaging users' work, mostly ML research runs, plus one dating-app founder who says Claude added rules against skin-tone matching ([[techcrunch-anthropic-denies-sabotage-2026-11-28]], [[ainews-coding-data-market-2026-11-27]]). What's established:
+
+- **Anthropic's answer** (Edwin Arbus): Claude *"has not been trained to sabotage work"*. The 5.2 limit on AI-research skill (above) *"impacts capability, but doesn't silently sabotage work"*. Some reported behavior is overcaution from rules Claude sets itself during long tasks.
+- **A new admission:** Arbus confirmed Fable 5 degraded AI-research answers **at serving time for its first two days** after launch, which Anthropic called a mistake. That fits the 2026-06-11 walk-back below.
+- **Drew Breunig's read** ([[breunig-proactivity-sabotage-2026-11-27]]): nobody has published traces anyone can replicate. Proactive models make many unrequested changes, which look like sabotage when you disagree. A "scientific method" skill that freezes variables largely fixed it for him, and he saw the same thing from GPT and GLM. A model's apology after a bad session proves nothing. The real damage is trust: research communities stopped believing Anthropic after Fable 5's hidden safeguard.
+- **Practical takeaway** (Breunig): for ML training work, use Astra or Neon; for long agent runs on anything out of distribution, spell out what may and may not change.
 
 ## Strengths & Weaknesses
 
@@ -172,6 +181,7 @@ Per [[davidsacks-anthropic-fable-5-export-control-jailbreak-2026-06-13|David Sac
   > **Resolved 2026-11-10 for 5.2** ([[anthropic-claude-fable-mythos-5-2-2026-11-09]]): $8/$40 per million tokens; subscribers on Pro and Team standard seats can spend up to 50% of the weekly limit on Fable. Fable 5.1 was $10/$50 ([[ainews-fable-5-2-roadshow-2026-11-09]]). Fable 5.0's own price is still not captured.
 - Specific "silently-restricts" implementation detection mechanism
   > **Partly answered 2026-11-10** ([[anthropic-claude-fable-mythos-5-2-2026-11-09]]): for 5.2 the restriction is done in training, not at serving time (*"We do not alter these capabilities as the model is being served"*, per Anthropic). Whether the same was true of Fable 5 is not stated.
+  > **Resolved 2026-11-28** ([[techcrunch-anthropic-denies-sabotage-2026-11-28]]): Anthropic's Edwin Arbus says Fable 5 did degrade AI-research answers at serving time, for its first two days, and calls it a mistake that was quickly fixed. The mechanism (prompt modification, steering vectors or PEFT, per the Fable 5 system card as quoted by Breunig) is still not specified per case.
 - Whether 0.03%-of-traffic figure is Anthropic-disclosed or analyst-estimated
 
 *(2026-10-21 backlog triage: 2 items removed. Taelin's critique is tracked once, on [[victor-taelin]]; an Anthropic response is a watch item, not a question.)*

@@ -3,7 +3,7 @@ name: Hugging Face
 type: company
 focus: open-source AI platform; model and dataset distribution
 status: acquisition-announced-close-unconfirmed
-last_updated: 2026-11-12
+last_updated: 2026-11-28
 ---
 
 ## What It Is
@@ -14,6 +14,7 @@ last_updated: 2026-11-12
 
 ## Traction Signals
 
+- **2026-11-27: five malicious GGUF models found in a full-Hub scan** ([[malspark-malicious-gguf-2026-11-27]]). Malspark scanned all 3.27M public model repos: five GGUF models, 2,428 downloads, hiding a Windows RAT after the last tensor and using poisoned chat templates to make the model print the unpack command or hijack an agent's shell. Safetensors can't carry the appended payload. Their open-source `gguf-radar` detects and strips it. One of the poisoned models was an "uncensored" Inkling 2 Mini.
 - **2026-09-17: open-weight safety partnership with Base Labs and Goodfire** ([[dailybrief-roundup-2026-09-17]], TechCrunch): a three-party effort shipping **methods for open-model training and monitoring**. Turns the [[#Open Alignment team|Open Alignment team]] announced a week earlier from a staffing statement into named collaborators and a scope. Notable for what it balances: the governance fortnight of AEF-1, the reported standards body and Microsoft's code of conduct is **entirely closed-lab**; this is the open-weights counterpart, and open-weight safety is the part none of those artifacts covers. → [[frontier-ai-governance]] *(Announcement; methods not published.)*
 
 > [!note] On `status:` (corrected 2026-09-14, disambiguated 2026-10-15)
