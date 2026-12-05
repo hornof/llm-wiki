@@ -3,7 +3,7 @@ name: Claude Mythos
 type: model
 provider: Anthropic
 status: announced
-last_updated: 2026-11-11
+last_updated: 2026-12-04
 ---
 
 ## What It Is
@@ -30,6 +30,8 @@ Claude Mythos is an [[anthropic]] preview model — not publicly available. Orig
 
 ## Community Sentiment
 
+- **2026-10-16 (found 2026-12-04): 53-hour quantum-circuit run** ([[ai-cryptanalysis-pqc-nsa-2026-12-04]], Anthropic research page). Claude Mythos 5, looping against an automated checker, beat the best published circuits on eight quantum primitives, including an elliptic-curve point-addition design with *"12% more qubits but 17x fewer gates"*.
+- **2026-12-04: Mythos 5.1 controls its chain of thought on request** better than most earlier Claude models, per Kaplan, an early sign of the ability to keep reasoning out of CoT ([[anthropic-kaplan-loss-curve-pacing-2026-12-04]]).
 Limited — only two public references as of May 7 2026. Both are Anthropic-adjacent (Mozilla has preview access; Anthropic's own research uses it). Independent practitioner sentiment will require wider availability.
 
 ## Naming Convention — **resolved 2026-06-09**

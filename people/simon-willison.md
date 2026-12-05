@@ -3,13 +3,14 @@ name: Simon Willison
 type: person
 affiliation: independent (creator of Datasette; co-creator of Django)
 signal_sources: [blog, twitter, github]
-last_updated: 2026-11-28
+last_updated: 2026-12-04
 ---
 
 ## Who They Are
 Simon Willison is an independent software engineer, blogger, and tooling builder. Co-creator of Django (2003–2005), creator of Datasette (open-source data publishing platform), and one of the most consistently high-signal practitioner voices on LLM tooling and applied AI engineering. Maintains a daily-cadence blog at simonwillison.net that has become a primary source for many practitioners tracking real-world LLM tool behavior, prompt-injection issues, and model-release evaluations.
 
 ## Their Current Focus
+- **2026-11-29 — second Lenny's Podcast** ([[willison-lennys-podcast-2026-11-29]]): typing code is the one engineering skill fading; experience is why he can run agents fast. His April prediction of half of engineers writing 95% of code with AI: *"we’re there, at least among the engineers I can observe"*.
 - **2026-11-28 — code-driven illustrations** ([[willison-code-driven-illustrations-2026-11-28]]): for diagrams, posters, UI and game assets, have a text model write SVG, HTML or Blender code instead of using an image model, because the result stays editable. He takes back his view that Anthropic had a product gap without an image model: *another variant of the bitter lesson*.
 - **2026-11-24 — three inflection points in a year** ([[willison-three-inflection-points-2026-11-24]]): Opus 4.5 made Claude Code a daily tool; Fable 5 introduced "Fable class" models (*"Give it a goal, give it the right tools, and watch it cook"*), a class he extends to Opus 5.5 and GPT-6 Astra; Opus 5.5 was the first model that *"appeared to understand fun"*. Undecided whether Fable 5.2 is a fourth. Also 2026-11-23: tried GLM-5.4 and shipped an `llm-glm` plugin ([[ainews-jensen-back-pretraining-curve-2026-11-23]]).
 - **2026-11-17/18 — external sandboxes; Stenberg on curl rewrites** ([[willison-external-sandboxes-2026-11-17]]): with Prime Radiant, a pattern where the agent stays outside and sends code into a sandbox, with three implementations behind one localhost API, a host allow-list and credential substitution. Next day they quoted Daniel Stenberg: agents turned curl's 185,000 lines of C into 340,000 of Rust while the real project merged 300+ commits and about 200 bug fixes.

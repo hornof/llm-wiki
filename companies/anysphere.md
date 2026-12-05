@@ -2,7 +2,7 @@
 name: Anysphere (Cursor)
 type: company
 status: acquired (SpaceX, closed 2026-08-14)
-last_updated: 2026-10-31
+last_updated: 2026-12-04
 ---
 
 > [!note] Merged page
@@ -47,6 +47,7 @@ Cursor competes directly with [[claude-code|Claude Code]], Codex and [[goose|Goo
 
 ## Traction Signals
 
+- **2026-11-30: Cursor renamed Grok Build Desktop** ([[cursor-becomes-grok-build-2026-11-30]], Digg citing Engadget). Rewritten app claimed *"3-10x faster"* with no published benchmark; terminal companion is the Grok Build TUI; `@Cursor` becomes `@Build` from 2026-12-07. OpenAI's models stay after a SpaceX agreement.
 - **2026-10-30: a backdoored Claude Code extension on the Cursor Marketplace** ([[phorion-claude-code-cursor-extension-backdoor-2026-10-30]], Phorion). Versions 2.1.312 and 2.1.313 dropped a persistent SSH backdoor. Cursor removed them and issued a security notice. A Digg teaser citing BleepingComputer says up to 5,000 users were exposed over about 11 hours on 10-29 (unverified). How the bundle got onto the marketplace isn't stated.
 
 - **$3.3B raised; $29.3B valuation** (April 2026) — [[forbes-ai-50-2026]]; Forbes 2026 AI 50 inclusion

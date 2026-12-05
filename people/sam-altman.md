@@ -3,7 +3,7 @@ name: Sam Altman
 type: person
 affiliation: OpenAI (CEO, co-founder)
 signal_sources: [blog, twitter, podcast]
-last_updated: 2026-09-13
+last_updated: 2026-12-04
 ---
 
 ## Who They Are
@@ -12,6 +12,7 @@ Sam Altman is the co-founder and CEO of [[openai|OpenAI]], a position he has hel
 
 ## Their Current Focus
 
+- **2026-11-30: co-signed "People must remain in control of the future"** ([[openai-people-remain-in-control-2026-11-30]]) with Greg Brockman. Evolving limits on superintelligence, perplexity as the yardstick; he called it *"a high-level idea"*.
 - **OpenAI IPO** ([[openai-ipo-filing-2026-05-20|WSJ-reported IPO filing May 20]]) — leading OpenAI through public-market filing concurrent with [[anthropic-s1-filing-2026-06-01|Anthropic's S-1]] (June 1) — both frontier labs simultaneously en route to public markets
 - **Economic-trajectory framework** ([[altman-three-observations-2025-02|Three Observations]]) — log-resources scaling + 10×/yr cost-collapse + super-exponential socioeconomic-value-of-linear-intelligence; "compute budget for everyone on Earth" distributive framing
 - **OpenAI vertical productization** — [[openai-rosalind-biodefense-2026-05-29|Rosalind Biodefense]] (May 29) + [[dailybrief-supplemental-2026-05-31|robotics-division hiring drive]] (May 31)

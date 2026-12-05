@@ -3,7 +3,7 @@ name: Dario Amodei
 type: person
 affiliation: Anthropic (co-founder, CEO)
 signal_sources: [blog, podcast, paper]
-last_updated: 2026-11-25
+last_updated: 2026-12-04
 ---
 
 ## Who They Are
@@ -14,6 +14,7 @@ Widely regarded as one of the most consequential AI-safety-and-capability voices
 
 ## Their Current Focus
 
+- **2026-11-30: "We Must Pace the Frontier, Part 2"** ([[amodei-pace-the-frontier-part-2-2026-11-30]]). Five principles for frontier AI law (risk assessments before internal training, mandatory testing with power to block, embedded evaluators, a 60-90 day RSI wait, capability-threshold blocking) and Anthropic's voluntary steps, headed by delaying its next pretraining run to January. Says he will make passing them *"one of my top priorities as Anthropic’s CEO"*. See [[frontier-ai-governance]].
 - **2026-11-25: "AI shouldn't govern humanity"** ([[dailybrief-roundup-2026-11-25]], Digg citing Axios, TechCrunch and Forbes). Responding to an Axios report that some Anthropic employees favour handing authority to superintelligent AI, Amodei said humans should make political decisions and separated governance by AI from automating tasks. He said some automation may warrant limits, citing autonomous AI development and job disruption. TechCrunch's headline has him calling the accusation "absurd". This came in Anthropic's first week as a public company.
 
 - **Anthropic at near-$1T valuation** — leading Anthropic through the [[anthropic-series-h-65b-965b-2026-05-28|Series H $65B raise at $965B post-money]] (May 28 2026), the largest single-event capital event in wiki-tracked AI history
