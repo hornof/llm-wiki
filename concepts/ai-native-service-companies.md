@@ -2,7 +2,7 @@
 name: AI-Native Service Companies
 type: concept
 maturity: emerging
-last_updated: 2026-09-28
+last_updated: 2026-12-04
 ---
 
 ## Definition
@@ -150,3 +150,9 @@ Six days after the eight-pieces guide above, [[greg-isenberg|Isenberg]] publishe
 The firms on this page sell **the outcome, delivered mostly by agents with a small human review layer** — Isenberg's own eight pieces make the review layer step five. In [[gregisenberg-escalate-to-human-button-2026-09-25]] he asks for **that layer as a consumer button**: *"I'd pay real money for a button that hands the job to a human who finishes it and reports back."*
 
 Same architecture, different buyer. It suggests the AI-native-services shape is not specific to B2B — it is what you get whenever the last mile needs a person and the first 99% doesn't. The precedent he cites is the one to beat: Meta's **M** (2015-2018) failed at **90% human / 10% AI**, and his entire case is that the ratio has inverted. *(Unevidenced; a product wish, not a company.)*
+
+## A lab-backed exemplar talks pricing — Ode (2026-12-04)
+
+Ode, Anthropic's services venture built on Fractional AI, launched in July with $1.5B from Anthropic, Blackstone, Hellman & Friedman and others ([[latent-space-ode-ai-services-2026-12-04]]). It gets work through private-equity portfolios rather than a sales team, keeps teams small (its CTO thinks *"four people can create a billion dollars in value in a few months"*), and calls the model the platform, so it builds none. On pricing, outcome-based deals get messy in practice, and hourly billing is the real exposure: *"if you're a massive services business with hundreds of thousands of people trying to build them out by the hour, you're in big trouble right now."*
+
+**Against this page's billable-day section (above):** Ode is the strongest named case for the thesis, with a lab's money behind it. It is also the interviewee describing its own model; no outcome figures were given.

@@ -2,7 +2,7 @@
 name: AI for Science
 type: concept
 maturity: active-research
-last_updated: 2026-11-29
+last_updated: 2026-12-04
 ---
 
 ## Definition
@@ -31,6 +31,12 @@ Google DeepMind is the most prominent institution pursuing AI for science at sca
 A second pattern emerged in May 2026: [[vibe-physics]], where frontier LLMs (GPT-5.x) are used in iterative dialogue to *derive novel theoretical results*. [[alex-lupsasca]] (OpenAI Science) documented GPT-5.2 deriving novel gluon-amplitude and graviton results that had stumped expert humans for over a year. This is a categorically different mode than AlphaFold-style application: model produces *frontier theoretical conjectures*, not interpolation on a well-defined problem. — [[latent-space-lupsasca-vibe-physics-2026-05]]
 
 **AI-assisted cryptanalysis as a research *methodology* (2026-07-28/30)** ([[dailybrief-roundup-2026-07-30]], via [[simon-willison|Willison]]): Anthropic researchers prompted **Claude to discover mathematical weaknesses** in the post-quantum signature scheme **HAWK** and in **weakened AES variants**, then **published the prompts**. The load-bearing signal is *methodological, not the flaws themselves* (**practical impact ≈ zero** — real-world crypto isn't broken): it demonstrates a new mode of **AI-as-research-accelerant** — prompt-engineering a model to hunt for attack surfaces in a formal domain, with the prompt chain as the reproducible artifact. Extends the vibe-physics pattern (novel research-grade findings) from theoretical physics to **cryptanalysis/security**; a datapoint for Jack Clark's *"automation reaching too-hard-to-automate work"* thread ([[jack-clark]]).
+
+## An autonomous lab finds a reaction, and a lab's maths finds a cipher weakness (2026-11-30 / 12-04)
+
+**Chemistry:** Gemini 4 Argon with Molecule.one's Maria platform proposed a skeletal-editing reaction, planned 384 experiments and analysed the results in a robotic lab, from idea to a commercially relevant result in a month ([[techcrunch-molecule-one-gemini-alien-science-2026-11-30]]). Humans found the ingredient incompatibility both they and the AI missed, and the team reports hallucinated citations. One result; the second one is what to watch.
+
+**Cryptanalysis:** Anthropic disclosed a theoretical quantum attack on the lattice maths behind the NIST post-quantum standards, reportedly found by prompting Claude, and the NSA advised an immediate PQC transition ([[ai-cryptanalysis-pqc-nsa-2026-12-04]]). The nearest published primary is Anthropic's October quantum-circuits page: Claude Mythos 5, in a closed loop with an automated checker, cut gate counts on elliptic-curve point addition, the core of quantum attacks on ECC. **It is the same pattern as the Lean-checked results below — a model searching against a checker — and the first one with a direct security consequence.**
 
 ## Lean-checked quantum circuits, and GPT-6 designs proteins (2026-11-24)
 

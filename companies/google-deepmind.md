@@ -2,7 +2,7 @@
 name: Google DeepMind
 type: company
 status: active
-last_updated: 2026-11-29
+last_updated: 2026-12-04
 ---
 
 ## What It Is
@@ -28,6 +28,7 @@ Combine deep learning (then newly published by Hinton) with reinforcement learni
 - **SynthID Bio — watermarking AI-generated proteins** while preserving function. Extends the SynthID provenance line from media into **biology**, where the downstream artifact is physical. Proof of concept. → [[frontier-ai-governance]]
 
 ## Traction Signals
+- **2026-11-30: a new one-pot reaction from Gemini 4 Argon and Molecule.one's autonomous lab** ([[techcrunch-molecule-one-gemini-alien-science-2026-11-30]]). Idea to result in a month; humans corrected it twice. See [[ai-for-science]].
 - **2026-11-28: Kavukcuoglu credits Gemini's gains to self-improvement** ([[digg-kavukcuoglu-gemini-self-improvement-2026-11-28]], Digg on the FT). Says Google will keep human oversight; AGI is the *north star* with *no concrete definition*. No figures for the self-improvement contribution or Neon's usage records. See [[recursive-self-improvement]].
 
 - **2026-11-11: AlphaGenome 2** ([[deepmind-alphagenome-2-2026-11-11]]). Predicts how DNA variants change gene activity in specific cell types, taking the cell type as an input. Trained on over 107 million single-cell profiles. DeepMind reports it finds nearly twice as many causal variants as AlphaGenome 1 (30% vs. 16% on TenK10K). Free API for non-commercial research. See [[ai-for-science]].

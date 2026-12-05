@@ -3,7 +3,7 @@ name: GPT-6.2 (Astra + Sol)
 type: model
 provider: OpenAI
 status: available
-last_updated: 2026-11-25
+last_updated: 2026-12-04
 ---
 
 ## What It Is
@@ -33,6 +33,7 @@ Sol is the default to try for coding and agent work given the FrontierCode resul
 
 ## Community Sentiment
 
+- 2026-11-25 / 12-04: a launch billing error discounted Astra and Sol 6.2 usage; after the fix subscribers *"reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol."* OpenAI's run rate didn't rise after the launch ([[openai-50b-run-rate-stalls-2026-12-04]]).
 - 2026-11-24: Simon Willison counts GPT-6 Astra among his "Fable class" models but doesn't mention 6.2 ([[willison-three-inflection-points-2026-11-24]]).
 - 2026-11-23: Perplexity's CEO says Gemini 4 Neon's traffic growth comes partly from users switching away from Opus 5.5 and Sol 6.2 ([[ainews-jensen-back-pretraining-curve-2026-11-23]]).
 

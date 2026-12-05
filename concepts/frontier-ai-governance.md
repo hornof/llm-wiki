@@ -2,7 +2,7 @@
 name: Frontier AI Governance
 type: concept
 maturity: active-research
-last_updated: 2026-11-25
+last_updated: 2026-12-04
 ---
 
 ## Definition
@@ -14,6 +14,19 @@ last_updated: 2026-11-25
 Per [[hassabis-frontier-ai-framework-standards-body-2026-07-14|Demis Hassabis]], AGI is *"probably only a few short years away"* while *"advances on the frontier are outpacing our understanding of the technology"* and the field is *"locked in an extremely intense, multilayered commercial and geopolitical race."* Governance determines whether accelerating capability (cyber, bio, and *"increasingly agentic, recursively self-improving systems"*) is deployed with adequate safeguards. The stance most frontier voices converge on: **"cautious optimism"** — proceed, but build the testing/oversight infrastructure in the *"precious window before AGI arrives."*
 
 ## Current State
+
+### Two labs publish pacing plans, and the first evaluator dispute (2026-11-30 to 12-04)
+
+**Four documents in five days, and together they are the most concrete pacing proposals the wiki has recorded from labs.**
+
+- **Anthropic delayed a frontier pretraining run** ([[amodei-pace-the-frontier-part-2-2026-11-30]]). Amodei's essay moves the next model's pretraining from November to January, not prompted by an incident, and says the delay will be extended if security and alignment work isn't ready. Anthropic also paused general release of new frontier models until its misuse classifiers improve, and starts a 14-day wait before a frontier-advancing model may work on capabilities research. For law he proposes five principles: risk assessments before internal training, mandatory testing with power to block internal runs as well as releases, embedded evaluators required of every frontier lab, a 60-90 day RSI wait, and blocking models that cross capability thresholds without matching safety. Federal law as a floor, not a ceiling.
+- **OpenAI proposed limits on superintelligence** ([[openai-people-remain-in-control-2026-11-30]]): "evolving limits" relative to people, perplexity as the yardstick, monitorability as the first threshold's test. It disclosed a September pause on training its most capable models. It gave no number, enforcer or timetable.
+- **Kaplan answered Pachocki's loss proposal** ([[anthropic-kaplan-loss-curve-pacing-2026-12-04]], replying to [[pachocki-perplexity-and-intelligence-2026-11-22]]). Anthropic published its loss curve and argued loss alone is a bad limit: it misses RL gains, it can be made to look worse at no cost, and capping it pushes labs toward RL, which Anthropic's evidence (called "preliminary and circumstantial") suggests is the riskier route. Proposed instead: several measures together, audited by embedded evaluators.
+- **The first evaluator dispute went public** ([[techcrunch-openai-restricts-evaluators-apollo-2026-12-04]]). Apollo's head of research says OpenAI scoped its assessment to *"one part of one model’s training"*. OpenAI's head of research calls that a mischaracterization: the part is the entire RL lineage of its next frontier model.
+
+**What changed.** Until now this page recorded pacing as an idea and evaluators as a programme. This week a lab blocked one of its own training runs and said what would unblock it, and the two largest labs now disagree in public on the metric, not on whether to have one. **The two proposals both rest on embedded evaluators, and the same week shows that "employee-like access" has no agreed definition.** Amodei wants it in law; the Apollo dispute is what it looks like when the lab defines it. That gap is the next thing to watch: whether Apollo's report says it couldn't conclude, as Nightingale predicts.
+
+**A pause no law asked for.** In the same week the NYT reported the NSA asked OpenAI and Anthropic to pause cryptography research and confine it to a small team working with the agency ([[ai-cryptanalysis-pqc-nsa-2026-12-04]]). Single-outlet report. If it holds, it is a government pausing a research area at two labs by request, with no statute, while the labs' own proposals ask for a statute with a defined process. *(All four lab documents are self-reports; nothing in them has been independently verified yet.)*
 
 ### The rename reaches a federal survey — Census Bureau, Executive Order 14434 (2026-10-19, read 2026-11-02)
 
@@ -259,7 +272,7 @@ Recorded deliberately thin: **the wiki has the finding, not the report.** No mec
 
 That inverse relationship is the thing to watch. Self-coordination is accelerating **because** regulation is not, which is the standing failure mode of self-regulatory bodies: the standard is written by the parties it binds, at the moment they most want to avoid one written by someone else.
 
-**Next falsifiable checkpoint** *(updated 2026-09-20 — two of three already met)*: the spec is published and evaluators are named (METR, Transluce, SecureBio). **What remains untested is the only part that bites: a lab failing against it, and what follows.** The 100+-expert letter argues the access and legal-protection conditions are not yet real enough for that to happen.
+**Next falsifiable checkpoint** *(updated 2026-09-20 — two of three already met)*: the spec is published and evaluators are named (METR, Transluce, SecureBio). **What remains untested is the only part that bites: a lab failing against it, and what follows.** The 100+-expert letter argues the access and legal-protection conditions are not yet real enough for that to happen. *(**Partly answered 2026-12-04:** Anthropic reports holding back its own frontier releases and a pretraining run because its safeguards weren't ready ([[amodei-pace-the-frontier-part-2-2026-11-30]]). That is a lab failing its own bar, self-reported, not failing an outside evaluator. The outside-evaluator side produced its first public dispute the same week, over access rather than results ([[techcrunch-openai-restricts-evaluators-apollo-2026-12-04]]). The checkpoint as written, an evaluator finding a failure and something following from it, is still untested.)*
 
 **Day-nine update (2026-09-16)** ([[dailybrief-roundup-2026-09-16]]). Two additions that cut in opposite directions:
 

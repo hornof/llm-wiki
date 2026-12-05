@@ -2,7 +2,7 @@
 name: Recursive Self-Improvement
 type: concept
 maturity: emerging
-last_updated: 2026-11-29
+last_updated: 2026-12-04
 ---
 
 ## Definition
@@ -165,6 +165,12 @@ On Dwarkesh Patel's podcast ([[dwarkesh-kokotajlo-erdil-2026-11-27]]), Daniel Ko
 ## A lab chief credits self-improvement for the release pace (Kavukcuoglu, 2026-11-28)
 
 Koray Kavukcuoglu of Google DeepMind told the Financial Times that recursive self-improvement is behind Gemini's recent gains and its four releases in a few months (Argon, Carbon, Hydrogen, Neon), and that Google will never fully give up human oversight ([[digg-kavukcuoglu-gemini-self-improvement-2026-11-28]], Digg's summary; the FT piece wasn't read). The interview gives no measurement of how much it contributed or how autonomous the loop is, so it is a claim about direction, not evidence of the loop this page defines.
+
+## A lab sets a waiting period, and the metric fight starts (2026-11-30 / 12-04)
+
+Anthropic now waits 14 days after training each frontier-advancing model before using it on capabilities research ([[amodei-pace-the-frontier-part-2-2026-11-30]]). Amodei calls it an experiment and says it is enough to stop *"the tightest version of the RSI loop (where a new model immediately starts improving the next)"*. For law he proposes 60-90 days, with an agency able to extend it. He separates everyday AI-assisted development from *"full RSI"*, where models build successors without human understanding, and says AI can't do the latter yet.
+
+Kaplan's reply to Pachocki ([[anthropic-kaplan-loss-curve-pacing-2026-12-04]]) argues the thing to measure is *"How much AI is speeding up AI research, and to what extent humans are still in the loop"*, which he calls possibly *"the most important thing to limit"* and the hardest to measure. **This is the first time a lab has named the RSI rate itself as the variable a limit should track**, rather than loss or compute. No one has a metric for it yet; METR's 11-05 estimate for Anthropic (above) is the nearest thing.
 
 ## Related Concepts
 
