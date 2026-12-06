@@ -2,7 +2,7 @@
 name: Recursive Self-Improvement
 type: concept
 maturity: emerging
-last_updated: 2026-12-04
+last_updated: 2026-12-06
 ---
 
 ## Definition
@@ -171,6 +171,10 @@ Koray Kavukcuoglu of Google DeepMind told the Financial Times that recursive sel
 Anthropic now waits 14 days after training each frontier-advancing model before using it on capabilities research ([[amodei-pace-the-frontier-part-2-2026-11-30]]). Amodei calls it an experiment and says it is enough to stop *"the tightest version of the RSI loop (where a new model immediately starts improving the next)"*. For law he proposes 60-90 days, with an agency able to extend it. He separates everyday AI-assisted development from *"full RSI"*, where models build successors without human understanding, and says AI can't do the latter yet.
 
 Kaplan's reply to Pachocki ([[anthropic-kaplan-loss-curve-pacing-2026-12-04]]) argues the thing to measure is *"How much AI is speeding up AI research, and to what extent humans are still in the loop"*, which he calls possibly *"the most important thing to limit"* and the hardest to measure. **This is the first time a lab has named the RSI rate itself as the variable a limit should track**, rather than loss or compute. No one has a metric for it yet; METR's 11-05 estimate for Anthropic (above) is the nearest thing.
+
+## The waiting period should start at release, Dwarkesh argues (2026-12-02)
+
+Dwarkesh accepts Amodei's 60-90 day wait but adds a condition: no model may be used to build its successor until it has been publicly deployed for at least 90 days ([[dwarkesh-no-internal-external-gap-2026-12-02]]). His case is that the internal RSI loop is the riskiest place to run an untested model. He also expects the gap between internal and external models to widen by default, citing a leaked letter (unverified) that puts Anthropic's own share of Claude usage at about a third. His voluntary ask is for Anthropic to start its 14-day clock at release. The same week, MI6's chief called RSI *"imminent"* ([[mi6-metreweli-ai-crisis-hotlines-2026-12-05]]).
 
 ## Related Concepts
 

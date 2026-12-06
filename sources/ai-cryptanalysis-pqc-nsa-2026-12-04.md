@@ -22,6 +22,8 @@ One story in several pieces, 2026-11-30 to 12-04. Anthropic disclosed a theoreti
 
 **Why it matters here.** It is the first case in the wiki of a government asking labs to stop a research area because of what the models found, with no statute behind the request. It also bears on [[frontier-ai-governance]]'s disclosure question: who decides when a lab-found weakness goes public.
 
+**Update 2026-12-06 (step 5a).** The labs' joint statement ([[openai-anthropic-joint-crypto-statement-2026-12-05]]) confirms the separation this page draws: weaknesses in *"some of the cryptography that protects the internet"*, NIST's post-quantum standards unaffected, and *"unrelated to Anthropic’s recent papers on lattice cryptography"*. It doesn't name the affected schemes, so the ECC reading is still the blog's inference.
+
 ## Pages Updated
 
 - [[frontier-ai-governance]] — the NSA request as an extra-legal pause

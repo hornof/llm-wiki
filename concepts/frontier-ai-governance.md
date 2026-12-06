@@ -2,7 +2,7 @@
 name: Frontier AI Governance
 type: concept
 maturity: active-research
-last_updated: 2026-12-04
+last_updated: 2026-12-06
 ---
 
 ## Definition
@@ -15,6 +15,14 @@ Per [[hassabis-frontier-ai-framework-standards-body-2026-07-14|Demis Hassabis]],
 
 ## Current State
 
+### Three replies in two days: the labs on cryptography, Dwarkesh on the waiting period, MI6 on testing (2026-12-02 to 12-05)
+
+- **The labs answer the NSA, and two crypto stories separate** ([[openai-anthropic-joint-crypto-statement-2026-12-05]]). OpenAI and Anthropic say they each found weaknesses in current internet cryptography while testing unreleased models. They say NIST's post-quantum standards are unaffected and the findings are unrelated to Anthropic's lattice papers. Both are moving their own systems to PQC by the first half of 2027. Citing Goldwasser, they argue that slowing research won't stop adversaries. That is their public answer to the reported NSA pause request, though they don't name it. Methods and timelines stay unpublished.
+- **Dwarkesh amends Amodei's waiting period** ([[dwarkesh-no-internal-external-gap-2026-12-02]]): the clock should only start once the model is public. His reasoning is that a model too risky to release is too risky to use for RSI. He asks Anthropic to apply this voluntarily to its next model.
+- **MI6 backs independent pre-release testing** ([[mi6-metreweli-ai-crisis-hotlines-2026-12-05]]). At the Doha Forum, Blaise Metreweli called for West–China crisis hotlines and incident reporting, and asked developers in both countries to open models to independent testing. These are proposals with no agreed parties.
+- **OpenAI's own account of measuring alignment** ([[openai-how-we-measure-alignment-2026-12-03]]) admits that eval awareness rises with each generation. It covers only methods OpenAI runs itself, and it appeared the day before Apollo's complaint.
+
+**What changed.** Independent testing now has backing from a lab CEO (Amodei's embedded evaluators), a public commentator and an intelligence chief, in the same week one evaluator said its access had been narrowed. No government has yet made testing a requirement.
 ### Two labs publish pacing plans, and the first evaluator dispute (2026-11-30 to 12-04)
 
 **Four documents in five days, and together they are the most concrete pacing proposals the wiki has recorded from labs.**

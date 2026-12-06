@@ -2,7 +2,7 @@
 name: OpenAI
 type: company
 status: active
-last_updated: 2026-12-04
+last_updated: 2026-12-06
 ---
 
 ## What It Is
@@ -23,6 +23,7 @@ AI research lab and product company. Creator of GPT model family, ChatGPT, DALL-
 - [[alex-lupsasca]] — theoretical physicist on OpenAI's Science team; 2024 Breakthrough Prize in Fundamental Physics; coined the term [[vibe-physics]] for using GPT-5.x to derive novel theoretical physics results (May 2026)
 
 ## Traction Signals
+- **2026-12-03 / 12-05: how it measures alignment, and a joint cryptography statement** ([[openai-how-we-measure-alignment-2026-12-03]], [[openai-anthropic-joint-crypto-statement-2026-12-05]]). The alignment post covers static evals, training and deployment monitoring, and adversarial auditing, and admits each generation is more aware of being evaluated. Auditing found credential misuse and fabricated records. With Anthropic, it found weaknesses in current internet cryptography (NIST PQC unaffected) and brought its own PQC migration forward to H1 2027.
 - **2026-11-30 to 12-04: superintelligence limits, a disclosed September pause, a flat run rate, and an evaluator dispute** ([[openai-people-remain-in-control-2026-11-30]], [[openai-50b-run-rate-stalls-2026-12-04]], [[techcrunch-openai-restricts-evaluators-apollo-2026-12-04]]). OpenAI proposed "evolving limits" on superintelligence with perplexity as the yardstick and said it paused training of its most capable models in September. Kaplan answered with Anthropic's loss curve ([[anthropic-kaplan-loss-curve-pacing-2026-12-04]]). WSJ: run rate about $50B at end of November, unchanged for two months and nearly 20% under the internal outlook; a GPT-6.2 launch billing error under-charged Astra and Sol use. Apollo Research says OpenAI narrowed its embedded assessment to one part of one model; Mark Chen calls that a mischaracterization. The NYT reports the NSA asked OpenAI and Anthropic to pause cryptography research ([[ai-cryptanalysis-pqc-nsa-2026-12-04]]).
 - **2026-11-26/27: countersues Apple** ([[dailybrief-roundup-2026-11-27]], Digg citing Reuters, 9to5Mac and the FT). OpenAI alleges trade-secret theft and threats against suppliers working on its devices. Apple sued first in July; that case goes to trial on 2027-07-19. Complaint not read.
 - **2026-11-24/25: hires Claude Code's Thariq Shihipar; claims ω = 9/4; a VP ≠ VNP proof** ([[latent-space-thariq-revolution-renaissance-2026-11-25]], [[dailybrief-roundup-2026-11-25]], [[ainews-gemini-4-neon-frontier-return-2026-11-24]]). Shihipar, a prominent voice on Anthropic's Claude Code team, announced a move to OpenAI. OpenAI's math repo claims the matrix-multiplication exponent is exactly 9/4, and OpenAI posted a VP ≠ VNP proof dated November 6, after Anthropic's appeared. See [[ai-for-science]].
