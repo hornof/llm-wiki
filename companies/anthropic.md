@@ -2,7 +2,7 @@
 name: Anthropic
 type: company
 status: active
-last_updated: 2026-12-04
+last_updated: 2026-12-06
 ---
 
 ## What It Is
@@ -102,6 +102,7 @@ Cataloged via [[rubenhassid-anthropic-30-term-map-2026-05]] — single secondary
 - **Connectors** — links between Claude and user apps (often bundled with Skills as Plugins)
 
 ## Traction Signals
+- **2026-12-05: joint cryptography statement with OpenAI** ([[openai-anthropic-joint-crypto-statement-2026-12-05]]). Weaknesses found in current internet cryptography while testing unreleased models, reported to the US government. NIST PQC is unaffected, and the findings are unrelated to Anthropic's lattice papers. Its own PQC migration is brought forward to H1 2027. Methods not published.
 - **2026-11-30 to 12-04: next pretraining run delayed, release pause, loss curve published, lattice result** ([[amodei-pace-the-frontier-part-2-2026-11-30]], [[anthropic-kaplan-loss-curve-pacing-2026-12-04]], [[ai-cryptanalysis-pqc-nsa-2026-12-04]]). Pretraining of the next model moved from November to January for weight security and alignment, and will be extended if needed. General release of new frontier models paused until misuse classifiers improve; full internal deployment of one frontier model delayed (neither named). A 14-day wait before using a frontier-advancing model on capabilities research. Dozens of staff moved from RL, pretraining and inference to safety work, *"and we are now moving over 100 more."* Kaplan published the pretraining loss curve and said most Claude models released this year used under 1e26 FLOPs. Separately, Anthropic disclosed a theoretical quantum attack on the lattice maths behind ML-KEM, reportedly found by prompting Claude, and co-signed a nine-company statement urging fast PQC migration. The NYT reports the NSA asked it and OpenAI to pause cryptography research. See [[frontier-ai-governance]].
 - **2026-12-04: Ode, Anthropic's services venture, on the record** ([[latent-space-ode-ai-services-2026-12-04]]). Built around Fractional AI; $1.5B from Anthropic, Blackstone, Hellman & Friedman and others. See [[ai-native-service-companies]].
 - **2026-11-25 snapshot: what a subscription is worth in API terms** ([[real-api-pricing-repo-2026-11-29]], Fei-Craft/real-api-pricing). An open dataset converts plans to an effective price per million tokens on one cache-heavy workload, assuming the whole allowance is used. Opus 5.5: API $0.419; Pro $0.00657 (about 3B tokens a month); Max 5x, now Max, $0.00545 (about 18B); Max 20x, now Ultra, $0.00634 (about 32B). At full use the $100 plan is about 77 times cheaper than the API. Claude allowances are the repo's estimates of the permanent limits from 2026-09-14, rated medium confidence, and half the usage doubles the price. Compare the SemiAnalysis reconstruction under 2026-10-30 below: subscriptions about 18% of revenue on more than half of compute.

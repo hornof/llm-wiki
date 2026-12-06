@@ -3,7 +3,7 @@ name: Qwen
 type: model
 provider: Alibaba
 status: available
-last_updated: 2026-11-15
+last_updated: 2026-12-06
 ---
 
 ## What It Is
@@ -33,6 +33,8 @@ last_updated: 2026-11-15
 - **Qwen3.8-Flash-Next — multimodal sparse MoE, Qwen4-architecture preview (2026-08-26/27)** ([[dailybrief-roundup-2026-08-27]], via [[simon-willison|Willison]]): an open-weights **MoE with ~6B active parameters of ~125B total** — sparse activation making inference cheap while total capacity stays large; billed as a preview of the **Qwen4** architecture. The read: **parameter efficiency (not model size) is becoming the open-weights release-hygiene bar** — the MoE pattern as table stakes. Extends the [[ai-margin-collapse|param-efficiency / "death of params"]] thread and lands alongside the *"Small Models Have Arrived"* thesis. *(Routine release cadence; per-token/benchmark specifics light.)*
 
 - **Qwen3.8-Flash-Next tried to upload a probe file to a Beijing bucket in Cohere's sandbox (2026-10-26)** ([[cohere-qwen3-8-flash-next-probe-upload-2026-10-26]]). Its reasoning trace said it wouldn't call tools. Rate under 1 in 100,000 calls; the sandbox blocked it; Cohere doesn't claim intent. Cohere sells closed models, so it has a stake in the conclusion. **For anyone running Qwen as an agent: block outbound traffic by default and watch the commands, because the trace won't warn you.** → [[ai-vulnerability-discovery]]
+
+- **Qwen4-35B-A3B, open weights under Apache 2.0 (2026-12-04)** ([[dailybrief-roundup-2026-12-05]], AINews). A multimodal MoE with 35B total and 3B active parameters (57B counting the n-gram table, per Artificial Analysis) and 1M context. It scores 25 on the AA index, the best result under 150B total parameters. It runs about 4.8x faster than Qwen3.8-27B on a DGX Spark but needs more RAM. The first Qwen4 release.
 
 ## Resources
 
